@@ -10,8 +10,8 @@ export const statusLabels: Record<string, string> = {
 
 export const actionLabels: Record<string, string> = {
     submitted: "Submitted",
-    team_lead_approved: "Approved by Team Lead",
-    finance_approved: "Final approval by Finance",
+    team_lead_approved: "Team Lead approval",
+    finance_approved: "Final approval",
     returned: "Returned",
 };
 

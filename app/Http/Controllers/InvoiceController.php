@@ -61,7 +61,7 @@ class InvoiceController extends Controller
                 'action' => $d->action,
                 'actor' => $d->user->name,
                 'reason' => $d->reason,
-                'at' => $d->created_at->format('d M Y, H:i'),
+                'at' => $d->created_at->timezone('Asia/Kuala_Lumpur')->format('d M Y, H:i'),
             ]),
             'can' => $this->actionsFor($user, $v, $v->version_number === $latestNumber),
         ]);
