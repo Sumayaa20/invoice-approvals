@@ -19,7 +19,7 @@ Each reviewer's decision is recorded against the exact version they saw.
 ## Setup
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/Sumayaa20/invoice-approvals.git
 cd invoice-approvals
 
 composer install
