@@ -10,9 +10,13 @@ class InvoiceVersion extends Model
 {
     // The possible statuses of a version
     public const DRAFT = 'draft';
+
     public const AWAITING_TEAM_LEAD = 'awaiting_team_lead';
+
     public const AWAITING_FINANCE = 'awaiting_finance';
+
     public const APPROVED = 'approved';
+
     public const RETURNED = 'returned';
 
     protected $fillable = [

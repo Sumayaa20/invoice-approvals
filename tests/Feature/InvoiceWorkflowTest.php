@@ -191,7 +191,6 @@ test('D: repeating a decision does not add a duplicate approval', function () {
     $this->workflow->submit($this->author, $v1);
     $this->workflow->approve($this->teamLead, $v1);
 
-
     expect(fn () => $this->workflow->approve($this->teamLead, $v1))
         ->toThrow(ValidationException::class);
 

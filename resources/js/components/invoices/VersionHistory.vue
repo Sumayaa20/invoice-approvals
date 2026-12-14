@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { actionLabels, statusLabels, type Version } from "@/lib/invoice";
-import { computed, ref, watch } from "vue";
+import { actionLabels, statusLabels, type Version } from '@/lib/invoice';
+import { computed, ref, watch } from 'vue';
 
 // Shows the version tabs, the selected version's fields, and its decision history.
 const props = defineProps<{ versions: Version[]; initial: number }>();
@@ -20,7 +20,7 @@ const current = computed(
 
 function choose(number: number) {
     selected.value = number;
-    emit("select", number);
+    emit('select', number);
 }
 </script>
 

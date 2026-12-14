@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import VersionHistory from "@/components/invoices/VersionHistory.vue";
-import { statusLabels, type Version } from "@/lib/invoice";
-import { Head, router, useForm, usePage } from "@inertiajs/vue3";
-import { computed, ref, watch } from "vue";
+import VersionHistory from '@/components/invoices/VersionHistory.vue';
+import { statusLabels, type Version } from '@/lib/invoice';
+import { Head, router, useForm, usePage } from '@inertiajs/vue3';
+import { computed, ref, watch } from 'vue';
 
 defineOptions({
     layout: {
-        breadcrumbs: [{ title: "Invoices", href: "/invoices" }],
+        breadcrumbs: [{ title: 'Invoices', href: '/invoices' }],
     },
 });
 
@@ -36,7 +36,7 @@ const workflowError = computed(
 
 // Simple actions: submit, approve, create next version
 const busy = ref(false);
-function act(action: "submit" | "approve" | "revise") {
+function act(action: 'submit' | 'approve' | 'revise') {
     router.post(
         `/versions/${current.value.id}/${action}`,
         {},
@@ -51,10 +51,10 @@ function act(action: "submit" | "approve" | "revise") {
 // Editing a draft
 const editing = ref(false);
 const editForm = useForm({
-    supplier: "",
-    description: "",
-    quantity: "" as string | number,
-    unit_price: "",
+    supplier: '',
+    description: '',
+    quantity: '' as string | number,
+    unit_price: '',
 });
 function startEdit() {
     editForm.supplier = current.value.supplier;
@@ -73,7 +73,7 @@ function saveEdit() {
 
 // Returning with a reason
 const returning = ref(false);
-const returnForm = useForm({ reason: "" });
+const returnForm = useForm({ reason: '' });
 function sendReturn() {
     returnForm.post(`/versions/${current.value.id}/return`, {
         preserveScroll: true,

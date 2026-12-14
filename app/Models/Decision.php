@@ -8,8 +8,11 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 class Decision extends Model
 {
     public const SUBMITTED = 'submitted';
+
     public const TEAM_LEAD_APPROVED = 'team_lead_approved';
+
     public const FINANCE_APPROVED = 'finance_approved';
+
     public const RETURNED = 'returned';
 
     // Decisions are never edited, so there is no updated_at column

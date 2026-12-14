@@ -12,7 +12,7 @@ return new class extends Migration
             $table->id();
             $table->foreignId('invoice_version_id')->constrained();
             $table->foreignId('user_id')->constrained();
-            //Stores  type of action taken on invoice version.
+            // Stores  type of action taken on invoice version.
             $table->string('action');
             $table->text('reason')->nullable(); // required when returning
             $table->timestamp('created_at')->useCurrent();

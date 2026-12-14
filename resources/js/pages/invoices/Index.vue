@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { statusLabels } from "@/lib/invoice";
-import { Head, Link, useForm } from "@inertiajs/vue3";
-import { ref } from "vue";
+import { statusLabels } from '@/lib/invoice';
+import { Head, Link, useForm } from '@inertiajs/vue3';
+import { ref } from 'vue';
 
 defineOptions({
     layout: {
-        breadcrumbs: [{ title: "Invoices", href: "/invoices" }],
+        breadcrumbs: [{ title: 'Invoices', href: '/invoices' }],
     },
 });
 
@@ -22,14 +22,14 @@ defineProps<{ invoices: Row[]; canCreate: boolean }>();
 
 const showForm = ref(false);
 const form = useForm({
-    supplier: "",
-    description: "",
-    quantity: "",
-    unit_price: "",
+    supplier: '',
+    description: '',
+    quantity: '',
+    unit_price: '',
 });
 
 function create() {
-    form.post("/invoices", { onSuccess: () => form.reset() });
+    form.post('/invoices', { onSuccess: () => form.reset() });
 }
 </script>
 
@@ -45,7 +45,7 @@ function create() {
                 class="rounded-md bg-foreground px-3 py-2 text-sm text-background"
                 @click="showForm = !showForm"
             >
-                {{ showForm ? "Cancel" : "New invoice" }}
+                {{ showForm ? 'Cancel' : 'New invoice' }}
             </button>
         </div>
 

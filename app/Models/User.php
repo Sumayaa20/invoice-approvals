@@ -37,7 +37,9 @@ class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
 
     // The three roles in the approval workflow
     public const ROLE_AUTHOR = 'author';
+
     public const ROLE_TEAM_LEAD = 'team_lead';
+
     public const ROLE_FINANCE = 'finance';
 
     public function isAuthor(): bool

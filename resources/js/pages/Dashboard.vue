@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { statusLabels } from "@/lib/invoice";
-import { dashboard } from "@/routes";
-import { Head, Link } from "@inertiajs/vue3";
+import { statusLabels } from '@/lib/invoice';
+import { dashboard } from '@/routes';
+import { Head, Link } from '@inertiajs/vue3';
 
 defineOptions({
     layout: {
-        breadcrumbs: [{ title: "Dashboard", href: dashboard() }],
+        breadcrumbs: [{ title: 'Dashboard', href: dashboard() }],
     },
 });
 

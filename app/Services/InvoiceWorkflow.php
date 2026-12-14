@@ -136,7 +136,7 @@ class InvoiceWorkflow
         abort(403, 'Only reviewers can approve invoices.');
     }
 
-   /** Return a version at the reviewer's stage, with a reason. */
+    /** Return a version at the reviewer's stage, with a reason. */
     public function returnVersion(User $reviewer, InvoiceVersion $version, ?string $reason): InvoiceVersion
     {
         $this->ensureNotOwnSubmission($reviewer, $version);
@@ -166,7 +166,7 @@ class InvoiceWorkflow
     // Helpers
     // ---------------------------------------------------------------
 
-     /**
+    /**
      * Updates the version status and records the decision
      * within a single transaction.
      *
@@ -206,7 +206,7 @@ class InvoiceWorkflow
         return $version->refresh();
     }
 
-   /** Total calculated on the server in sen, so it's always exact. */
+    /** Total calculated on the server in sen, so it's always exact. */
     private function fieldsWithTotal(array $fields): array
     {
         $quantity = (int) $fields['quantity'];
@@ -223,7 +223,7 @@ class InvoiceWorkflow
 
     private function nextReference(): string
     {
-        return 'INV-' . (1000 + (int) Invoice::max('id') + 1); // INV-1001, INV-1002...
+        return 'INV-'.(1000 + (int) Invoice::max('id') + 1); // INV-1001, INV-1002...
     }
 
     private function ensureRole(User $user, string $role): void

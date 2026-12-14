@@ -115,8 +115,6 @@ class InvoiceController extends Controller
         return $this->backTo($next);
     }
 
-   
-
     /** Validate the form. Quantity must be a whole number >= 1, price > 0 with up to 2 decimals. */
     private function validated(Request $request): array
     {

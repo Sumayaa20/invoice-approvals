@@ -1,18 +1,18 @@
 // Shared labels and types for the invoice pages
 
 export const statusLabels: Record<string, string> = {
-    draft: "Draft",
-    awaiting_team_lead: "Awaiting Team Lead",
-    awaiting_finance: "Awaiting Finance",
-    approved: "Approved",
-    returned: "Returned",
+    draft: 'Draft',
+    awaiting_team_lead: 'Awaiting Team Lead',
+    awaiting_finance: 'Awaiting Finance',
+    approved: 'Approved',
+    returned: 'Returned',
 };
 
 export const actionLabels: Record<string, string> = {
-    submitted: "Submitted",
-    team_lead_approved: "Team Lead approval",
-    finance_approved: "Final approval",
-    returned: "Returned",
+    submitted: 'Submitted',
+    team_lead_approved: 'Team Lead approval',
+    finance_approved: 'Final approval',
+    returned: 'Returned',
 };
 
 export type Decision = {
